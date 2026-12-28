@@ -1,0 +1,12 @@
+[package]
+name = "android-agent-emulator"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Aplikasi emulator perangkat virtual Android-like ditulis dalam Rust untuk AI agent (Muse, Manus, Codex)"
+
+[[bin]]
+name = "aae"
+path = "src/main.rs"
+
+[dependencies]
